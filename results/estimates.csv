@@ -1,0 +1,6 @@
+model,estimate,std_error,observations
+"OLS, age at first interview",-0.237,0.011,295266
+"IV, age at first interview",-0.43,0.021,295266
+"OLS, current age, country, wave",-0.049,0.013,295266
+"IV, current age, country, wave",0.056,0.06,295266
+"Fixed effects, wave",-0.096,0.015,322525
